@@ -32,7 +32,7 @@ Every strategy in this library was originally shared and verified on the [ALGOGE
 |---|----------|-------------|-------|-------|--------|--------|
 | 1 | [momentum-cross-sectional](strategies/momentum-cross-sectional/) | equity basket | long/short momentum | beginner | ✅ ported | [forum #483](https://algogene.com/community/post/483) |
 | 2 | [macd-gold-xauusd](strategies/macd-gold-xauusd/) | gold (XAUUSD) | trend-following | beginner | ✅ ported | [forum #478](https://algogene.com/community/post/478) |
-| 3 | psy-sentiment-btc | BTCUSD | sentiment | beginner | 🚧 planned | [forum #477](https://algogene.com/community/post/477) |
+| 3 | [psy-sentiment-btc](strategies/psy-sentiment-btc/) | BTCUSD | sentiment | beginner | ✅ ported | [forum #477](https://algogene.com/community/post/477) |
 | 4 | weekly-momentum-metals | XAUUSD + XAGUSD | weekly rebalance | beginner | 🚧 planned | [forum #454](https://algogene.com/community/post/454) |
 | 5 | cpi-breakout-gold | gold (XAUUSD) | event-driven | intermediate | 🚧 planned | [forum #515](https://algogene.com/community/post/515) |
 | 6 | martingale-explained | FX | guide + example | all | 🚧 planned | [forum #114](https://algogene.com/community/post/114) |
